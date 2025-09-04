@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <form>
+
+        <h1>Currency Convertor</h1>
+        <label id="Text">Choose Amount:</label>
+        <input type="number" value="1" id="amount"><br><br>
+
+        <h4>Convert To:</h4>
+        <input type="radio" name="Currency" id="usd"onclick="
+        textLable();
+        ">
+        <lable for="Currency">USD($)</lable><br>
+        <input type="radio" name="Currency" id="zar" onclick="
+        textLable();
+        ">
+        <lable for="Currency">ZAR(R)</lable><br><br>
+
+        <button onclick="
+        convert();
+        " type="button">Submit</button>
+
+        <p id="amountResult"></p>
+
+    </form>
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
